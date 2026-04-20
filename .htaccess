@@ -1,0 +1,12 @@
+php_flag display_errors Off
+php_value error_reporting 0
+
+Options -Indexes
+
+ErrorDocument 404 /apps/404.php
+ErrorDocument 500 /apps/500.php
+
+<Files .htaccess>
+    Order Allow,Deny
+    Deny from all
+</Files>
